@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "chrome-devtools": {
+      "type": "local",
+      "command": ["npx", "-y", "chrome-devtools-mcp@latest"],
+      "env": {
+        "CHROME_PATH": "/tmp/chrome/chrome/linux-152.0.7928.0/chrome-linux64/chrome",
+        "CHROME_BIN": "/tmp/chrome/chrome/linux-152.0.7928.0/chrome-linux64/chrome",
+        "PUPPETEER_CHROMIUM_REVISION": "152.0.7928.0"
+      }
+    }
+  }
+}
